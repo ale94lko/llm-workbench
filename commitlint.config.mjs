@@ -4,6 +4,9 @@
 /** @type {import('@commitlint/types').UserConfig} */
 export default {
   extends: ['@commitlint/config-conventional'],
+  ignores: [
+    (message) => message.includes('Signed-off-by: dependabot[bot] <support@github.com>'),
+  ],
   rules: {
     // Allow `merge:` for conflict-resolution commits on PR branches (see CI commitlint job).
     'type-enum': [
