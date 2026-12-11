@@ -8,6 +8,7 @@ export default {
     (message) => message.includes('Signed-off-by: dependabot[bot] <support@github.com>'),
   ],
   rules: {
+    'body-max-line-length': [0],
     // Allow `merge:` for conflict-resolution commits on PR branches (see CI commitlint job).
     'type-enum': [
       2,
