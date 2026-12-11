@@ -61,6 +61,9 @@
     "typescript": "~5.9.3",
     "compression": "1.8.2",
     "braces": "file:vendor/braces",
-    "node-forge": "https://codeload.github.com/digitalbazaar/forge/tar.gz/529a5b4f004595c8f8a75697eca958efe1a2f70d"
+    "node-forge": "https://codeload.github.com/digitalbazaar/forge/tar.gz/529a5b4f004595c8f8a75697eca958efe1a2f70d",
+    "minimatch": "11.0.12",
+    "glob": "14.0.9",
+    "tar": "8.1.7"
   }
 }
