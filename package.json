@@ -51,7 +51,7 @@
     "@vitest/coverage-v8": "^5.0.5",
     "@vue/test-utils": "^2.5.1",
     "eslint": "^10.13.0",
-    "happy-dom": "^21.0.3",
+    "happy-dom": "^21.0.4",
     "typescript": "~5.9.3",
     "vitest": "^5.0.0",
     "vue-tsc": "^3.3.13",
@@ -61,6 +61,9 @@
     "typescript": "~5.9.3",
     "compression": "1.8.2",
     "braces": "file:vendor/braces",
-    "node-forge": "https://codeload.github.com/digitalbazaar/forge/tar.gz/529a5b4f004595c8f8a75697eca958efe1a2f70d"
+    "node-forge": "https://codeload.github.com/digitalbazaar/forge/tar.gz/529a5b4f004595c8f8a75697eca958efe1a2f70d",
+    "minimatch": "11.0.12",
+    "glob": "14.0.9",
+    "tar": "8.1.7"
   }
 }
