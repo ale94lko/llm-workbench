@@ -127,8 +127,10 @@ CI fails `npm audit` at `--audit-level=moderate` (`.github/workflows/ci.yml` `qu
 | --- | --- | --- |
 | [GHSA-86w9-cpqp-85rv](https://github.com/advisories/GHSA-86w9-cpqp-85rv) | `node-forge` → tarball of [forge#1152](https://github.com/digitalbazaar/forge/pull/1152) (`1.4.1-0`) | No official npm release yet; used only via `listhen` tooling |
 | [GHSA-vfj7-8cjw-p6xm](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm) | `braces` → `file:vendor/braces@3.0.4` | Adds nesting-depth guard (max 100); drop when upstream ships a fix |
-
-Also pin `compression@1.8.2` via overrides (closes GHSA-vc2v-76pw-4v95 through `serve`).
+| [GHSA-vc2v-76pw-4v95](https://github.com/advisories/GHSA-vc2v-76pw-4v95) | `compression@1.8.2` | Pulled in through `serve` |
+| [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249), [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4) | `minimatch@11.0.12` | 10.2.6 is the last 10.x and is still inside the vulnerable range |
+| [GHSA-qxr8-q827-836c](https://github.com/advisories/GHSA-qxr8-q827-836c), [GHSA-c6wh-w8c3-cv3g](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g) | `glob@14.0.9` | `js-beautify` and `@sentry/bundler-plugins` still pull `glob@13` (`<=14.0.5`) |
+| node-tar `<=8.0.1` | `tar@8.1.7` | `@mapbox/node-pre-gyp` (via `@vercel/nft`) pins `tar@7`, and 7.5.24 is the end of that line |
 
 Audit (#70):
 
