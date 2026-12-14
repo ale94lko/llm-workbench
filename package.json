@@ -26,18 +26,18 @@
     "audit:ci": "node scripts/check-npm-audit.mjs"
   },
   "dependencies": {
-    "@lucide/vue": "^1.59.0",
-    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@lucide/vue": "^1.90.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@pinia/nuxt": "^1.0.3",
-    "@sentry/browser": "^11.8.0",
-    "@sentry/node": "^11.8.0",
-    "@tailwindcss/vite": "^4.3.3",
+    "@sentry/browser": "^11.26.0",
+    "@sentry/node": "^11.26.0",
+    "@tailwindcss/vite": "^4.3.5",
     "clsx": "^2.1.1",
     "nuxt": "^4.6.2",
     "pinia": "^4.0.3",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "tailwind-merge": "^3.7.0",
-    "valibot": "^1.5.0",
+    "tailwind-merge": "^3.7.3",
+    "valibot": "^1.6.0",
     "vue": "^3.5.43",
     "vue-router": "^5.3.1"
   },
@@ -46,21 +46,24 @@
     "@emnapi/runtime": "^1.11.3",
     "@nuxt/eslint": "^1.17.0",
     "@pinia/testing": "^2.0.2",
-    "@playwright/test": "^1.64.1",
+    "@playwright/test": "^1.65.2",
     "@vitejs/plugin-vue": "^6.0.9",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.5.1",
     "eslint": "^10.13.0",
-    "happy-dom": "^21.0.3",
+    "happy-dom": "^21.0.4",
     "typescript": "~5.9.3",
     "vitest": "^5.0.0",
-    "vue-tsc": "^3.3.13",
+    "vue-tsc": "^3.4.1",
     "braces": "file:vendor/braces"
   },
   "overrides": {
     "typescript": "~5.9.3",
     "compression": "1.8.2",
     "braces": "file:vendor/braces",
-    "node-forge": "https://codeload.github.com/digitalbazaar/forge/tar.gz/529a5b4f004595c8f8a75697eca958efe1a2f70d"
+    "node-forge": "https://codeload.github.com/digitalbazaar/forge/tar.gz/529a5b4f004595c8f8a75697eca958efe1a2f70d",
+    "minimatch": "11.0.12",
+    "glob": "14.0.9",
+    "tar": "8.1.7"
   }
 }
